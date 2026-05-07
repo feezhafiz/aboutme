@@ -14,7 +14,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Profile',
+      title: 'Profile Card',
       theme: ThemeData(
         scaffoldBackgroundColor: const Color(0xFFF3F3F3),
       ),
